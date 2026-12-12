@@ -23,4 +23,4 @@ All parts of the shelf and the cubes still on it are obstacles for the planner.
 
 10 of 10 runs put all four cubes in the bin (40 cubes), in 89 to 103 s per run.
 
-[Back to the overview](../README.md)
+[Back to the overview](../README.md) · [Next: two arms and doors](../task4_locker/README.md)
